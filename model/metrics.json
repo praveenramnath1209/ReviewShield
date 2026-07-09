@@ -1,0 +1,33 @@
+{
+    "accuracy": 0.9689,
+    "precision_genuine": 0.9685,
+    "recall_genuine": 0.9694,
+    "f1_genuine": 0.969,
+    "precision_fake": 0.9694,
+    "recall_fake": 0.9685,
+    "f1_fake": 0.9689,
+    "macro_f1": 0.9689,
+    "cv_scores": [
+        0.9665,
+        0.9657,
+        0.9681,
+        0.9655,
+        0.9659
+    ],
+    "mean_cv_accuracy": 0.9663,
+    "std_cv_accuracy": 0.0009,
+    "confusion_matrix": [
+        [
+            9685,
+            315
+        ],
+        [
+            306,
+            9694
+        ]
+    ],
+    "best_C": 0.5,
+    "external_holdout_accuracy": 0.8261,
+    "external_holdout_size": 23,
+    "note": "internal test-split accuracy reflects a deduplicated, source-stratified split; external_holdout_accuracy is measured on hand-written text not produced by the synthetic generator and is the better real-world signal."
+}
