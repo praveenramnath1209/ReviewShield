@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pkl
+model/
+!model/metrics.json
+.streamlit/
